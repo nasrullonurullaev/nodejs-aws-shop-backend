@@ -1,0 +1,44 @@
+[
+  {
+    "id": "7567ec4b-b10c-48c5-9345-fc73c48a80aa",
+    "title": "Cloud Native Hoodie",
+    "description": "Soft hoodie for late-night deploy sessions.",
+    "price": 48,
+    "count": 7
+  },
+  {
+    "id": "7567ec4b-b10c-48c5-9345-fc73c48a80a1",
+    "title": "Serverless Mug",
+    "description": "Ceramic mug with enough capacity for one more build.",
+    "price": 15,
+    "count": 12
+  },
+  {
+    "id": "7567ec4b-b10c-48c5-9345-fc73c48a80a3",
+    "title": "CDK Sticker Pack",
+    "description": "A small pack of laptop stickers for AWS builders.",
+    "price": 8,
+    "count": 25
+  },
+  {
+    "id": "7567ec4b-b10c-48c5-9345-fc73348a80a1",
+    "title": "TypeScript Notebook",
+    "description": "Dotted notebook for architecture notes and API sketches.",
+    "price": 18,
+    "count": 10
+  },
+  {
+    "id": "7567ec4b-b10c-48c5-9445-fc73c48a80a2",
+    "title": "Lambda Desk Mat",
+    "description": "Wide desk mat with a clean serverless pattern.",
+    "price": 32,
+    "count": 5
+  },
+  {
+    "id": "7567ec4b-b10c-45c5-9345-fc73c48a80a1",
+    "title": "API Gateway Pin",
+    "description": "Minimal enamel pin for your backpack or lanyard.",
+    "price": 11,
+    "count": 18
+  }
+]
